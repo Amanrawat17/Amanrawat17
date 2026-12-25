@@ -1,14 +1,23 @@
-<h1 align="center">Hi 👋, I'm AMAN RAWAT</h1>
-<h3 align="center">A passionate full stack developer and Machine learning and Computer vision engineer from India</h3>
+# Aman Rawat · AI/ML Engineer
 
-- 🔭 I’m currently working on enhancing my skills
+I build computer vision systems for industrial sites and language tools for people who need answers from operational data. My work includes vehicle alignment on NVIDIA Jetson, OCR pipelines and natural-language reporting with SQL.
 
-- 🌱 I’m currently learning **NLP, DEEP LEARNING ,COMPUTER VISION **
+[Portfolio](https://rawatportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aman-rawat17/) · [Email](mailto:amanrawat9911637275@gmail.com)
 
-- 📫 How to reach me **amanrawat9911637275@gmail.com**
+## Personal projects
 
+| Project | Engineering decision | Where to start |
+| --- | --- | --- |
+| [Localink](https://github.com/Amanrawat17/Localink) | A phone hosts a chat room over local Wi-Fi. An extractive assistant finds tasks in messages without sending them to a cloud model. | [Assistant checks](https://github.com/Amanrawat17/Localink/blob/main/tests/assistant.cjs) |
+| [Apna Kharcha](https://github.com/Amanrawat17/ApnaKharcha) | A quantized Whisper model supports offline expense entry. Ambiguous amounts stay blank so users can correct them. | [Hindi, English and Hinglish parsing cases](https://github.com/Amanrawat17/ApnaKharcha/blob/main/src/Tests.java) |
+| [Kafal Trails](https://github.com/Amanrawat17/Kafal-Trails) | A React and Node.js travel guide for Uttarakhand separates external booking links from a disabled-by-default payment pilot. | [Service tests](https://github.com/Amanrawat17/Kafal-Trails/blob/main/test.mjs) |
 
-<img align="right" alt="codding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/7ed7d5ca074b48b328150e5a231e8d1f.gif">
+## What I work with
+
+- **Language applications** — Python, retrieval, text-to-SQL, Transformers, LangChain and LangGraph
+- **Computer vision** — OpenCV, object tracking, OCR and edge inference on NVIDIA Jetson
+
+I’m interested in GenAI and applied ML engineering roles in Delhi NCR, Pune or remote within India.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
