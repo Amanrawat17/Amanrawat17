@@ -2,7 +2,7 @@
 
 I build computer vision systems for industrial sites and language tools for people who need answers from operational data. My work includes vehicle alignment on NVIDIA Jetson, OCR pipelines and natural-language reporting with SQL.
 
-[Portfolio](https://rawatportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aman-rawat17/) · [Email](mailto:amanrawat9911637275@gmail.com)
+[Portfolio](https://aman-rawat-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aman-rawat17/) · [Email](mailto:amanrawat9911637275@gmail.com)
 
 ## Personal projects
 
